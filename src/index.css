@@ -1,0 +1,136 @@
+/* Global reset */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+
+  /* Background image */
+  background-image: url("./assets/media/bg.jpeg");
+  background-position: center;
+  background-repeat: no-repeat;  
+  background-size: cover;         
+  background-attachment: fixed;   
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: rgb(0, 0, 0); /* makes it readable on bg */
+  text-shadow: 4px 3px 3px rgba(156, 233, 50, 0.7);
+}
+
+/* Tabs */
+.tabs {
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  background-color:rgb(87, 114, 20);
+  color: 
+  rgb(255, 255, 255);
+  border: none;
+  padding: 8px 14px;
+  margin: 0 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: rgb(62, 114, 20);
+}
+
+/* Matches grid */
+.match-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 20px;
+  list-style: none; 
+  padding: 0;
+  margin: 20px 0;
+}
+
+/* Each match card */
+.match {
+  background: rgba(255, 255, 255, 0.9); 
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Teams row */
+.teams {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.score {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.vs {
+  margin: 0 10px;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Match meta info */
+.meta {
+  margin-top: 10px;
+}
+
+.comp {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+/* Buttons */
+.btn {
+  background: #144579;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background: #045ed1;
+}
+footer{
+  color: white;
+  
+}
+.date{
+  color: rgb(255, 255, 255);
+}
+
+/* Responsive for mobile */
+@media (max-width: 700px) {
+  .match-list {
+    grid-template-columns: 1fr; /* 1 column on small screens */
+  }
+}
